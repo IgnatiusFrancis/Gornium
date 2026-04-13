@@ -527,7 +527,7 @@ const response = await fetch('http://localhost:3000/copilot/query', {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json',
-    'Authorization': `Bearer ${yourJwtToken}`,  // from login
+    'Authorization': `Bearer ${yourJwtToken}`,  
   },
   body: JSON.stringify({ query: query, sessionId: currentSessionId })
 });
